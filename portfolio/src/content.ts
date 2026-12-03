@@ -28,7 +28,7 @@ export const callouts: Callout[] = [
 
 export const profile: string[] = [
     "I'm a 4th-year CS student at UBC looking for a **software engineering internship in Summer or Fall 2027**.",
-    'I build software for brain data, from tools for neural data management, processing, and training, to embedded firmware for prosthetics that reads signals to ML pipelines. I also develop for [nwPlus](#exp-nwplus) and [UBC Bionics](#exp-bionics). I want to work on the **software side of brain-computer interfaces**.',
+    'I build software for brain data, from tools for neural data management, processing, and training, to embedded firmware for prosthetics that reads signals to ML pipelines. I also develop for [nwPlus](#exp-nwplus) and [UBC Bionics](#exp-bionics).',
 ];
 
 export type LinkIcon = 'linkedin' | 'github' | 'resume' | 'email';
@@ -140,13 +140,14 @@ export const projects: ProjectItem[] = [
         href: 'https://github.com/KentoBaguetti/seigyo',
         tint: 'violet',
     },
-    {
-        id: 'hacker-wrapped',
-        title: 'Hacker Wrapped',
-        description: 'Spotify Wrapped, but for hackathons',
-        href: '#/writing/hacker-wrapped',
-        tint: 'navy',
-    },
+    // Hidden for now; the post still lives at #/writing/hacker-wrapped.
+    // {
+    //     id: 'hacker-wrapped',
+    //     title: 'Hacker Wrapped',
+    //     description: 'Spotify Wrapped, but for hackathons',
+    //     href: '#/writing/hacker-wrapped',
+    //     tint: 'navy',
+    // },
     {
         id: 'neuro-job-notifier',
         title: 'neuro job notifier',
